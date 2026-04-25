@@ -1,0 +1,8 @@
+huggingface_hub>=0.24,<1.0
+gradio==4.44.1
+spaces
+jinja2<3.1.4
+pydantic<2.11
+starlette<0.47
+fastapi<0.116
+https://github.com/abetlen/llama-cpp-python/releases/download/v0.3.20-cu124/llama_cpp_python-0.3.20-py3-none-linux_x86_64.whl
